@@ -1,0 +1,659 @@
+{
+  "versao": 1,
+  "atualizado": "2026-12-15",
+  "aviso": "",
+  "nutricao": {
+    "kcal": 2400,
+    "prot": 170,
+    "gord": 70,
+    "carb": 270,
+    "dicas": [
+      "Distribua a proteína em 4–5 refeições de 30–40 g.",
+      "Pese-se todo dia e use a média semanal; ajuste ±150–200 kcal após 2–3 semanas.",
+      "Perda ideal: 0,2–0,4 kg/semana. Se passar de 0,5 kg/semana, coma mais.",
+      "Creatina monohidratada 3–5 g/dia, todos os dias.",
+      "Cardio leve: 8–10 mil passos/dia e 2–3 sessões de 20–30 min (bicicleta leve ou caminhada)."
+    ]
+  },
+  "guias": [
+    {
+      "titulo": "Regras do joelho",
+      "itens": [
+        "Dor aceitável: até 3/10 durante o exercício, sem piorar no dia seguinte.",
+        "Se passar disso: reduza amplitude/carga ou troque o exercício.",
+        "Evite no início: ajoelhar no chão duro, saltos, corrida e agachamento profundo com carga alta.",
+        "Cadeira extensora só na fase 2 e sem dor, de 90° a 45° no início.",
+        "Dor que persiste por mais de 24 h ou piora: procure fisioterapeuta ou ortopedista do esporte."
+      ]
+    },
+    {
+      "titulo": "Como progredir",
+      "itens": [
+        "Dupla progressão: quando fizer o topo da faixa de repetições em todas as séries, suba a carga (o app sugere).",
+        "Descanse 2–3 min nos exercícios principais e 1–2 min nos isoladores.",
+        "Desça de forma controlada (2–3 s) e use amplitude completa.",
+        "A cada 6–10 semanas, ou se o desempenho cair, faça uma semana mais leve (deload)."
+      ]
+    }
+  ],
+  "short": {
+    "sup_a": "Sup A",
+    "inf_a": "Inf A",
+    "sup_b": "Sup B",
+    "inf_b": "Inf B",
+    "bra": "Braços"
+  },
+  "phases": {
+    "f1a": {
+      "label": "Fase 1A · Semanas 1–2",
+      "short": "1A",
+      "plan": "f1",
+      "cap": 2,
+      "days": {
+        "1": "sup_a",
+        "2": "inf_a",
+        "4": "sup_b",
+        "5": "inf_b"
+      },
+      "rir": "3–4",
+      "desc": "Adaptação: 4 dias (sem o sábado) e 2 séries por exercício. Termine com 3–4 repetições sobrando. Foque na técnica."
+    },
+    "f1b": {
+      "label": "Fase 1B · Semanas 3–4",
+      "short": "1B",
+      "plan": "f1",
+      "cap": 0,
+      "days": {
+        "1": "sup_a",
+        "2": "inf_a",
+        "4": "sup_b",
+        "5": "inf_b",
+        "6": "bra"
+      },
+      "rir": "3–4",
+      "desc": "Adaptação: 5 dias e séries completas da fase 1. Ainda sem ir à falha (3–4 repetições sobrando)."
+    },
+    "f2": {
+      "label": "Fase 2 · Semanas 5–12",
+      "short": "2",
+      "plan": "f2",
+      "cap": 0,
+      "days": {
+        "1": "sup_a",
+        "2": "inf_a",
+        "4": "sup_b",
+        "5": "inf_b",
+        "6": "bra"
+      },
+      "rir": "1–3",
+      "desc": "Treino principal: 1–3 repetições sobrando; nas últimas séries de isoladores pode chegar a 0–1. Use dupla progressão."
+    }
+  },
+  "plans": {
+    "f1": {
+      "sup_a": {
+        "name": "Superior A",
+        "focus": "Peito, costas, ombros e braços",
+        "items": [
+          ["supino_maq", 3, "8–12", 120],
+          ["puxada_alta", 3, "8–12", 120],
+          ["remada_sentada_maq", 2, "10–12", 90],
+          ["elev_lat", 2, "12–15", 75],
+          ["triceps_corda", 2, "10–15", 75],
+          ["rosca_direta", 2, "10–12", 75]
+        ]
+      },
+      "inf_a": {
+        "name": "Inferior A",
+        "focus": "Pernas, adaptado ao joelho",
+        "items": [
+          ["leg_press", 3, "10–12", 120, "Descida até ~90°, sem dor"],
+          ["stiff", 3, "8–12", 120],
+          ["mesa_flexora", 3, "10–15", 90],
+          ["elev_pelvica", 3, "10–12", 90],
+          ["panturrilha_pe", 3, "10–15", 75],
+          ["wall_sit", 3, "30–45 s", 60]
+        ]
+      },
+      "sup_b": {
+        "name": "Superior B",
+        "focus": "Ombros, costas, peito e braços",
+        "items": [
+          ["desenv_halt", 3, "8–12", 120],
+          ["puxada_neutra", 3, "8–12", 120],
+          ["peck_deck", 2, "12–15", 75],
+          ["remada_uni_cabo", 2, "10–12", 90],
+          ["face_pull", 2, "12–20", 60],
+          ["rosca_martelo", 2, "10–12", 75],
+          ["triceps_overhead", 2, "10–12", 75]
+        ]
+      },
+      "inf_b": {
+        "name": "Inferior B",
+        "focus": "Posterior, glúteos e panturrilha",
+        "items": [
+          ["goblet_box", 3, "8–12", 120],
+          ["step_up", 2, "8–10 por perna", 90],
+          ["mesa_flexora_sent", 3, "10–15", 90],
+          ["abdutora", 2, "12–15", 60],
+          ["panturrilha_sent", 3, "10–15", 75],
+          ["core", 3, "20–40 s ou 8–12", 60]
+        ]
+      },
+      "bra": {
+        "name": "Braços e ombros",
+        "focus": "Braços, ombros, panturrilha e abdômen",
+        "items": [
+          ["elev_lat_cabo", 3, "15–20", 60],
+          ["rosca_scott", 3, "10–15", 75],
+          ["triceps_testa", 3, "10–15", 75],
+          ["panturrilha_pe", 3, "10–15", 75],
+          ["abd_cabo", 3, "10–15", 60]
+        ]
+      }
+    },
+    "f2": {
+      "sup_a": {
+        "name": "Superior A",
+        "focus": "Força + peito e costas",
+        "items": [
+          ["supino_reto", 3, "5–8", 150],
+          ["remada_curvada", 3, "6–10", 150],
+          ["supino_inc_halt", 3, "8–12", 120],
+          ["puxada_alta", 3, "8–12", 120],
+          ["elev_lat", 3, "12–20", 60],
+          ["triceps_corda", 2, "10–15", 75],
+          ["rosca_direta", 2, "8–12", 75]
+        ]
+      },
+      "inf_a": {
+        "name": "Inferior A",
+        "focus": "Foco em quadríceps (joelho progressivo)",
+        "items": [
+          ["agach_box", 3, "6–10", 150, "Profundidade conforme a dor (≤ 3/10)"],
+          ["leg_press", 3, "10–15", 120],
+          ["extensora", 3, "10–15", 90, "Só se sem dor; comece em 90° → 45°"],
+          ["stiff", 3, "8–12", 120],
+          ["mesa_flexora", 2, "10–15", 90],
+          ["panturrilha_pe", 3, "8–12", 75]
+        ]
+      },
+      "sup_b": {
+        "name": "Superior B",
+        "focus": "Volume + alongamento",
+        "items": [
+          ["desenv_halt", 3, "6–10", 150],
+          ["remada_apoio", 3, "8–12", 120],
+          ["peck_deck", 3, "10–15", 75],
+          ["remada_uni_cabo", 3, "10–15", 90],
+          ["elev_lat_cabo", 3, "12–20", 60],
+          ["face_pull", 3, "12–20", 60],
+          ["triceps_overhead", 2, "10–15", 75],
+          ["rosca_inclinada", 2, "10–15", 75]
+        ]
+      },
+      "inf_b": {
+        "name": "Inferior B",
+        "focus": "Foco em posterior e glúteo",
+        "items": [
+          ["rdl", 3, "6–10", 150],
+          ["leg_press", 3, "8–12", 120, "Afundo búlgaro só se o joelho permitir"],
+          ["mesa_flexora_sent", 3, "10–15", 90],
+          ["extensora", 2, "12–15", 75, "Só se sem dor"],
+          ["elev_pelvica", 2, "8–12", 90],
+          ["panturrilha_sent", 3, "10–15", 75],
+          ["core", 3, "10–15", 60]
+        ]
+      },
+      "bra": {
+        "name": "Braços e ombros",
+        "focus": "Braços, ombros, panturrilha e abdômen",
+        "items": [
+          ["crossover", 2, "10–15", 75],
+          ["elev_lat_cabo", 3, "15–20", 60],
+          ["rosca_scott", 3, "10–15", 75],
+          ["triceps_testa", 3, "8–12", 75],
+          ["panturrilha_pe", 3, "8–15", 75],
+          ["abd_cabo", 3, "10–15", 60]
+        ]
+      }
+    }
+  },
+  "ex": {
+    "supino_reto": {
+      "yt": "pCPyqW60Wuk",
+      "n": "Supino reto (barra ou halteres)",
+      "inc": 2.5,
+      "q": "supino reto execução correta",
+      "c": [
+        "Deite com as escápulas juntas e para baixo, pés firmes no chão.",
+        "Desça até a altura do meio do peito, cotovelos a ~45–60° do tronco.",
+        "Empurre sem tirar os glúteos do banco e sem travar os cotovelos com força.",
+        "Punhos alinhados com os antebraços. Descida controlada de 2–3 s."
+      ]
+    },
+    "supino_maq": {
+      "n": "Supino na máquina (ou com halteres)",
+      "inc": 2.5,
+      "q": "supino máquina execução correta",
+      "c": [
+        "Ajuste o banco para que as pegadas fiquem na altura do meio do peito.",
+        "Costas e escápulas apoiadas no encosto, ombros para baixo.",
+        "Empurre sem travar os cotovelos; volte em 2–3 s até alongar o peitoral.",
+        "Punhos retos, sem deixar os ombros subirem em direção às orelhas."
+      ]
+    },
+    "supino_inc_halt": {
+      "yt": "o08b-jTMePQ",
+      "n": "Supino inclinado com halteres",
+      "inc": 2,
+      "q": "supino inclinado com halteres execução",
+      "c": [
+        "Banco a ~30°, escápulas juntas e para baixo.",
+        "Desça até alongar o peitoral, cotovelos a ~45–60° do tronco.",
+        "Empurre levemente em arco, sem bater os halteres no topo.",
+        "Use carga que permita controle total na descida."
+      ]
+    },
+    "remada_curvada": {
+      "yt": "s4jeKLRghTM",
+      "n": "Remada curvada (ou cavalinho)",
+      "inc": 2.5,
+      "q": "remada curvada execução correta",
+      "c": [
+        "Tronco inclinado a ~45°, coluna neutra, joelhos levemente flexionados.",
+        "Puxe os cotovelos para trás e para os quadris, não as mãos.",
+        "Contraia as escápulas no topo sem balançar o tronco.",
+        "Desça controlando até alongar as costas."
+      ]
+    },
+    "puxada_alta": {
+      "yt": "BOW9my4J_ek",
+      "n": "Puxada alta (pegada pronada)",
+      "inc": 2.5,
+      "q": "puxada alta execução correta",
+      "c": [
+        "Peito aberto, leve inclinação para trás, coxas presas sob o apoio.",
+        "Puxe os cotovelos para baixo e para trás até a barra chegar perto da clavícula.",
+        "Não balance o tronco para ajudar a puxada.",
+        "Suba devagar até alongar os dorsais, sem soltar o peso de uma vez."
+      ]
+    },
+    "puxada_neutra": {
+      "n": "Puxada pegada neutra",
+      "inc": 2.5,
+      "q": "puxada triângulo pegada neutra execução",
+      "c": [
+        "Peito aberto, ombros para baixo e para trás.",
+        "Puxe até o triângulo ficar próximo ao peito superior, cotovelos junto ao corpo.",
+        "Pausa de 1 s na contração, volta lenta.",
+        "Evite arquear demais a lombar."
+      ]
+    },
+    "remada_sentada_maq": {
+      "n": "Remada sentada na máquina",
+      "inc": 2.5,
+      "q": "remada sentada máquina execução",
+      "c": [
+        "Peito apoiado (se houver) ou tronco firme e ereto.",
+        "Puxe os cotovelos para trás, aproximando as escápulas.",
+        "Pausa de 1 s na contração; volta controlada até alongar.",
+        "Não encolha os ombros."
+      ]
+    },
+    "remada_apoio": {
+      "n": "Remada com apoio no peito",
+      "inc": 2,
+      "q": "remada com apoio no peito execução",
+      "c": [
+        "Peito firme no apoio, pés bem posicionados.",
+        "Puxe os cotovelos para trás/para cima na linha do quadril ou do peito.",
+        "Sem tirar o peito do apoio; ombros longe das orelhas.",
+        "Descida lenta até alongar totalmente as costas."
+      ]
+    },
+    "remada_uni_cabo": {
+      "n": "Remada unilateral no cabo",
+      "inc": 1.25,
+      "q": "remada unilateral cabo polia execução",
+      "c": [
+        "Tronco estável, uma mão apoiada, escápula livre para alongar na ida.",
+        "Puxe o cotovelo em direção ao quadril.",
+        "Evite girar o tronco; mova só o braço e a escápula.",
+        "Volta lenta até o alongamento completo."
+      ]
+    },
+    "elev_lat": {
+      "n": "Elevação lateral (halteres)",
+      "inc": 1,
+      "q": "elevação lateral halteres execução correta",
+      "c": [
+        "Leve inclinação do tronco à frente, cotovelos levemente flexionados.",
+        "Suba até a altura dos ombros, como se derramasse água de um copo.",
+        "Sem embalo: controle a descida em 2–3 s.",
+        "Carga leve e repetições limpas rendem mais que carga alta com roubo."
+      ]
+    },
+    "elev_lat_cabo": {
+      "n": "Elevação lateral no cabo",
+      "inc": 1.25,
+      "q": "elevação lateral no cabo execução",
+      "c": [
+        "Cabo atravessando o corpo, na polia baixa.",
+        "Suba o braço em arco lateral até a altura do ombro.",
+        "Tensão contínua: não relaxe embaixo.",
+        "Desça devagar."
+      ]
+    },
+    "triceps_corda": {
+      "n": "Tríceps na corda",
+      "inc": 1.25,
+      "q": "tríceps corda polia execução",
+      "c": [
+        "Cotovelos colados ao tronco e parados.",
+        "Estenda e abra a corda no final do movimento.",
+        "Não balance o tronco para ajudar.",
+        "Volte devagar até ~90° de cotovelo."
+      ]
+    },
+    "triceps_overhead": {
+      "n": "Tríceps overhead no cabo",
+      "inc": 1.25,
+      "q": "tríceps overhead cabo execução",
+      "c": [
+        "Cotovelos apontando para cima/frente, próximos da cabeça.",
+        "Alongue bem atrás da cabeça e estenda os cotovelos.",
+        "Evite arquear a lombar: contraia o abdômen.",
+        "Controle a volta."
+      ]
+    },
+    "triceps_testa": {
+      "n": "Tríceps testa",
+      "inc": 1.25,
+      "q": "tríceps testa barra W execução",
+      "c": [
+        "Cotovelos fixos, apontando para o teto.",
+        "Desça a barra em direção à testa (ou um pouco atrás da cabeça).",
+        "Estenda sem abrir os cotovelos.",
+        "Use barra W para poupar os punhos."
+      ]
+    },
+    "rosca_direta": {
+      "n": "Rosca direta",
+      "inc": 1.25,
+      "q": "rosca direta execução correta",
+      "c": [
+        "Cotovelos fixos ao lado do corpo, sem balançar o tronco.",
+        "Suba até a contração completa sem levantar os ombros.",
+        "Desça em 2–3 s até quase estender o cotovelo.",
+        "Punhos neutros."
+      ]
+    },
+    "rosca_martelo": {
+      "n": "Rosca martelo",
+      "inc": 1,
+      "q": "rosca martelo execução",
+      "c": [
+        "Pegada neutra (palmas voltadas para dentro).",
+        "Cotovelos fixos; suba sem balançar.",
+        "Desça controlando.",
+        "Alterne os braços ou faça simultâneo, sem roubar."
+      ]
+    },
+    "rosca_inclinada": {
+      "n": "Rosca inclinada",
+      "inc": 1,
+      "q": "rosca inclinada halteres execução",
+      "c": [
+        "Banco a 45–60°, braços pendendo para trás do tronco (alonga o bíceps).",
+        "Suba sem mover os cotovelos para frente.",
+        "Descida lenta até o alongamento total.",
+        "Carga moderada, amplitude completa."
+      ]
+    },
+    "rosca_scott": {
+      "n": "Rosca Scott",
+      "inc": 1.25,
+      "q": "rosca scott execução",
+      "c": [
+        "Braços apoiados no banco, axilas encaixadas no topo.",
+        "Suba até a contração, sem tirar o cotovelo do apoio.",
+        "Não estenda totalmente de forma brusca na descida.",
+        "Controle a descida em 2–3 s."
+      ]
+    },
+    "desenv_halt": {
+      "yt": "0uB7PH3oFVo",
+      "n": "Desenvolvimento com halteres (sentado)",
+      "inc": 2,
+      "q": "desenvolvimento ombros halteres execução",
+      "c": [
+        "Banco a 80–90°, abdômen firme, sem arquear a lombar.",
+        "Cotovelos um pouco à frente do plano do tronco.",
+        "Desça até ~90° de cotovelo e empurre sem bater os halteres.",
+        "Descida controlada."
+      ]
+    },
+    "peck_deck": {
+      "n": "Crucifixo no peck deck (ou cabo)",
+      "inc": 2.5,
+      "q": "peck deck crucifixo execução",
+      "c": [
+        "Costas apoiadas, cotovelos levemente flexionados.",
+        "Abra até alongar o peitoral sem desconforto no ombro.",
+        "Feche em arco, apertando o peitoral.",
+        "Volta lenta."
+      ]
+    },
+    "face_pull": {
+      "n": "Face pull",
+      "inc": 1.25,
+      "q": "face pull execução correta",
+      "c": [
+        "Corda na altura do rosto.",
+        "Puxe em direção ao rosto, abrindo os cotovelos e girando os punhos para fora.",
+        "Foque na parte de trás dos ombros e escápulas.",
+        "Carga leve, repetições limpas."
+      ]
+    },
+    "crossover": {
+      "n": "Crossover (polia baixa → alta)",
+      "inc": 1.25,
+      "q": "crossover polia baixa para alta execução",
+      "c": [
+        "Cotovelos levemente flexionados, tronco estável.",
+        "Faça um arco de baixo para cima, na frente do peito superior.",
+        "Aperte o peitoral no ponto final; volte devagar.",
+        "Sem balançar o tronco."
+      ]
+    },
+    "leg_press": {
+      "yt": "itJDw9I1qu4",
+      "n": "Leg press",
+      "inc": 5,
+      "knee": true,
+      "q": "leg press execução correta joelho",
+      "c": [
+        "Pés na altura média/baixa da plataforma, na largura dos ombros.",
+        "Desça até ~90° de joelho (menos, se não houver dor). Não deixe a lombar descolar do encosto.",
+        "Empurre pelo meio do pé, sem travar os joelhos no topo.",
+        "Joelhos alinhados com a ponta dos pés. Dor aceitável: até 3/10."
+      ]
+    },
+    "agach_box": {
+      "n": "Agachamento até a caixa (ou hack)",
+      "inc": 2.5,
+      "knee": true,
+      "q": "agachamento na caixa execução",
+      "c": [
+        "Pés na largura dos ombros, tronco firme.",
+        "Sente de leve na caixa/banco com controle e suba empurrando o chão.",
+        "Joelhos acompanham a direção dos pés.",
+        "Aumente a profundidade aos poucos, conforme o joelho tolerar (dor ≤ 3/10)."
+      ]
+    },
+    "goblet_box": {
+      "n": "Agachamento goblet até o banco",
+      "inc": 2,
+      "knee": true,
+      "q": "agachamento goblet execução",
+      "c": [
+        "Halter junto ao peito, cotovelos para baixo.",
+        "Sente no banco alto com controle, tronco ereto.",
+        "Suba empurrando o chão; joelhos alinhados com os pés.",
+        "Banco mais alto = menos carga no joelho; abaixe aos poucos."
+      ]
+    },
+    "step_up": {
+      "n": "Step-up em caixa baixa",
+      "inc": 2,
+      "knee": true,
+      "q": "step up execução correta",
+      "c": [
+        "Pé inteiro apoiado na caixa baixa (20–30 cm).",
+        "Suba com a perna de cima, sem impulso da perna de trás.",
+        "Desça devagar (3 s) controlando o joelho.",
+        "Dor aceitável: até 3/10."
+      ]
+    },
+    "stiff": {
+      "yt": "8R-Yz0yQIn0",
+      "n": "Stiff com halteres",
+      "inc": 2,
+      "q": "stiff com halteres execução correta",
+      "c": [
+        "Joelhos levemente flexionados e fixos.",
+        "Leve o quadril para trás, coluna neutra, halteres rente às pernas.",
+        "Desça até sentir alongar os posteriores; suba contraindo os glúteos.",
+        "Não arredonde a lombar."
+      ]
+    },
+    "rdl": {
+      "yt": "3YmW6SEkat0",
+      "n": "Levantamento terra romeno",
+      "inc": 2.5,
+      "q": "levantamento terra romeno execução",
+      "c": [
+        "Barra rente às pernas, coluna neutra, escápulas firmes.",
+        "Empurre o quadril para trás, joelhos levemente flexionados.",
+        "Desça até alongar os posteriores (geralmente abaixo do joelho).",
+        "Suba levando o quadril à frente."
+      ]
+    },
+    "mesa_flexora": {
+      "n": "Mesa flexora",
+      "inc": 2.5,
+      "q": "mesa flexora execução correta",
+      "c": [
+        "Quadril colado no banco, sem levantar.",
+        "Flexione os joelhos até a contração máxima.",
+        "Volta lenta (~3 s) até quase estender.",
+        "Sem arquear a lombar."
+      ]
+    },
+    "mesa_flexora_sent": {
+      "n": "Mesa flexora sentada",
+      "inc": 2.5,
+      "q": "cadeira flexora sentada execução",
+      "c": [
+        "Ajuste o eixo da máquina com o do joelho.",
+        "Costas apoiadas, apoio firme sobre as coxas.",
+        "Flexione até a contração; volte devagar.",
+        "Sem balanço."
+      ]
+    },
+    "extensora": {
+      "n": "Cadeira extensora (progressiva)",
+      "inc": 2.5,
+      "knee": true,
+      "q": "cadeira extensora execução",
+      "c": [
+        "Só use se não houver dor. Carga leve no início.",
+        "Comece com amplitude de 90° a ~45° e, ao longo das semanas, estenda mais.",
+        "Evite carga alta no final da extensão se doer no tubérculo.",
+        "Descida lenta (3 s)."
+      ]
+    },
+    "elev_pelvica": {
+      "yt": "kvmT_ZlgVI0",
+      "n": "Elevação pélvica",
+      "inc": 5,
+      "q": "elevação pélvica hip thrust execução",
+      "c": [
+        "Parte superior das costas apoiada no banco, pés na largura do quadril.",
+        "Suba até alinhar ombros, quadril e joelhos.",
+        "Queixo recolhido; contraia os glúteos 1–2 s no topo.",
+        "Não hiperestenda a lombar."
+      ]
+    },
+    "panturrilha_pe": {
+      "n": "Panturrilha em pé",
+      "inc": 5,
+      "q": "panturrilha em pé execução",
+      "c": [
+        "Amplitude total: alongue embaixo e suba o máximo.",
+        "Pausa de 1 s no alto e embaixo.",
+        "Sem quicar; movimento lento.",
+        "Joelhos estendidos (não travados)."
+      ]
+    },
+    "panturrilha_sent": {
+      "n": "Panturrilha sentada",
+      "inc": 5,
+      "q": "panturrilha sentada execução",
+      "c": [
+        "Joelhos a 90°, ponta do pé na plataforma.",
+        "Alongue embaixo, suba o máximo.",
+        "Pausa de 1 s na contração.",
+        "Movimento lento, sem quicar."
+      ]
+    },
+    "wall_sit": {
+      "n": "Isometria na parede (wall sit)",
+      "inc": 0,
+      "t": true,
+      "knee": true,
+      "q": "wall sit isometria execução",
+      "c": [
+        "Costas na parede, joelhos entre ~60° e 90°.",
+        "Peso nos calcanhares, joelhos alinhados com os pés.",
+        "Mantenha o tempo indicado respirando normalmente.",
+        "Dor aceitável: até 3/10. Se piorar, diminua o ângulo (fique mais alto)."
+      ]
+    },
+    "abdutora": {
+      "n": "Abdutora",
+      "inc": 2.5,
+      "q": "cadeira abdutora execução",
+      "c": [
+        "Costas apoiadas, tronco levemente inclinado à frente.",
+        "Abra as pernas sem balançar o tronco.",
+        "Pausa de 1 s ao final; volta controlada.",
+        "Carga moderada."
+      ]
+    },
+    "core": {
+      "n": "Prancha / dead bug / elevação de pernas",
+      "inc": 0,
+      "t": true,
+      "q": "prancha dead bug elevação de pernas barra execução",
+      "c": [
+        "Prancha: corpo alinhado, glúteos e abdômen contraídos.",
+        "Dead bug: lombar colada no chão enquanto alterna braço e perna.",
+        "Elevação de pernas na barra: sem balançar, suba com o abdômen.",
+        "Evite exercícios de joelhos no chão nas primeiras semanas."
+      ]
+    },
+    "abd_cabo": {
+      "n": "Abdômen no cabo (ou máquina)",
+      "inc": 2.5,
+      "q": "abdominal polia cabo execução",
+      "c": [
+        "Prefira a máquina ou o cabo com tapete grosso: evite apoiar o tubérculo do joelho no chão duro.",
+        "Flexione o tronco arredondando a coluna, aproximando costelas do quadril.",
+        "Quadril parado; o movimento vem do abdômen.",
+        "Volta lenta, sem soltar o peso."
+      ]
+    }
+  }
+}
